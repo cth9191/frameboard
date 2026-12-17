@@ -1,0 +1,15 @@
+# Keep all user data and generated pages out of commits.
+/config.json
+/library.js
+/gallery.html
+/media/
+/Thumbnails/
+/ocr.json
+*.tmp
+*.log
+__pycache__/
+*.py[cod]
+.venv/
+.env*
+.DS_Store
+Thumbs.db
